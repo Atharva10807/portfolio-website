@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website of Atharva showcasing skills, projects, and contact information.">
+  <meta name="keywords" content="portfolio, web development, HTML, CSS, JavaScript">
+  <meta name="author" content="Atharva">
+  <title>Atharva's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Atharva's Portfolio</h1>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false">
+        Menu
+      </button>
+    </div>
+    <nav id="main-navigation" role="navigation" aria-label="Main Navigation">
+      <ul>
+        <li><a href="#about-me">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about-me">
+      <h2>About Me</h2>
+      <p>
+        Hi, I am Atharva Malviya. I am currently learning HTML, CSS, and JavaScript to build a strong foundation in front-end development.
+        As an aspiring web developer, I am excited about creating modern, responsive, and user-friendly websites.
+      </p>
+      <p>
+        I enjoy working on projects that help me improve my coding skills and gain practical experience.
+        I am passionate about learning new technologies, solving problems, and turning ideas into functional digital experiences.
+      </p>
+      <p>
+        Through continuous learning and hands-on projects, I aim to grow as a developer and create websites that are both visually appealing and easy to use.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-filters">
+        <button type="button" onclick="filterProjects('all')">All</button>
+        <button type="button" onclick="filterProjects('web')">Web</button>
+        <button type="button" onclick="filterProjects('app')">App</button>
+      </div>
+
+      <div class="project-grid">
+        <article data-category="web">
+          <h3>Portfolio Website</h3>
+          <img src="image.png" alt="Screenshot of a portfolio website">
+          <p>
+            A responsive portfolio website built using HTML, CSS, and JavaScript to show skills, projects, and learning progress.
+          </p>
+        </article>
+
+        <article data-category="app">
+          <h3>Task Manager Application</h3>
+          <p>
+            A simple task management application designed to help users organize tasks and improve productivity.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Git and GitHub</li>
+        <li>Problem Solving</li>
+        <li>Basic SEO</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post" novalidate>
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Atharva. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
